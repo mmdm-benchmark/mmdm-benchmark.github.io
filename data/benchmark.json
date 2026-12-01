@@ -315,7 +315,7 @@
         "source": "https://typesafe.ai/",
         "size_basis": "undisclosed"
       },
-      "color": "#4C6A85",
+      "color": "#8C729A",
       "review": false,
       "metrics": {
         "single": 0.671692607003891,
@@ -856,7 +856,7 @@
         "verified_revision": "38c9dafbbef52dd04bae943c0c6ac918419adfd5",
         "license": "apache-2.0"
       },
-      "color": "#887498",
+      "color": "#7F8187",
       "review": false,
       "metrics": {
         "single": 0.490272373540856,
@@ -5373,7 +5373,7 @@
         "checked_at": "2026-11-13",
         "provider": "Google"
       },
-      "color": "#336CA4",
+      "color": "#6596A6",
       "review": false,
       "metrics": {
         "single": 0.6533952125061065,
@@ -5741,7 +5741,7 @@
         "provider": "Microsoft",
         "checked_at": "2026-11-20"
       },
-      "color": "#9C514F",
+      "color": "#526F9B",
       "review": false,
       "metrics": {
         "single": 0.6731517509727627,
@@ -6829,7 +6829,7 @@
         "checked_at": "2026-11-20",
         "license": "apache-2.0"
       },
-      "color": "#355D8E",
+      "color": "#6F8C72",
       "review": false,
       "metrics": {
         "single": 0.7624027237354085,
@@ -7012,7 +7012,7 @@
         "checked_at": "2026-12-01",
         "public_manifest_sha256": "8cb0eae1280be4f73051cc490f27df9b0d0bee51aaa1c60879e37220c01e8b04"
       },
-      "color": "#B38B4C",
+      "color": "#99814B",
       "review": false,
       "metrics": {
         "single": 0.6072470817120622,
@@ -7195,7 +7195,7 @@
         "checked_at": "2026-12-01",
         "public_manifest_sha256": "335b094c9d1b8a39028966189054ea8d832f4dab72a6e2838c543649f3edf243"
       },
-      "color": "#4F806A",
+      "color": "#AD9246",
       "review": false,
       "metrics": {
         "single": 0.768239299610895,
@@ -24480,7 +24480,7 @@
       "intern"
     ],
     "model_metadata_checked_at": "2026-12-01",
-    "display_policy_sha256": "4b64cc8c3b1590c2da000fca222a98952111549e5b0721111f2723249ffabea1",
+    "display_policy_sha256": "e79ba90f806c9417a457b350413aca90cf1ab55c275c8d71ac3e90e981343e32",
     "examples": "Three unmodified examples per category from the current 5,448-row release, with complementary sources, subcategories, and label types. No historical model response is attached.",
     "inference_policy": {
       "id": "single-step-decision-v1",

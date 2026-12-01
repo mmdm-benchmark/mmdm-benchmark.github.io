@@ -388,5 +388,14 @@
     "data/supplemental/pplx-decider-v1.3.json",
     "data/supplemental/lightdecision-1-4b.json",
     "data/supplemental/lightdecision-1-27b.json"
-  ]
+  ],
+  "model_colors": {
+    "jev": "#8C729A",
+    "pplx-decider-v1.3": "#6F8C72",
+    "microsoft-decision-1.1": "#526F9B",
+    "gemini-decision-1": "#6596A6",
+    "lightdecision-1-27b": "#AD9246",
+    "lightdecision-1-4b": "#99814B",
+    "intern": "#7F8187"
+  }
 }

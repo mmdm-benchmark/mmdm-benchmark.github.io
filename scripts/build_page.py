@@ -8,6 +8,17 @@ from pathlib import Path
 
 def build_page(out):
     data = json.loads((out / 'data/benchmark.json').read_text())
+    policy_path = out / 'config/model-display.json'
+    policy = json.loads(policy_path.read_text())
+    # Keep model colors consistent across charts and future snapshot rebuilds.
+    for model in data['models']:
+        model['color'] = policy.get('model_colors', {}).get(model['id'], model['color'])
+    data['provenance']['display_policy_sha256'] = hashlib.sha256(policy_path.read_bytes()).hexdigest()
+    for filename, payload in [('benchmark.json', data), ('provenance.json', data['provenance'])]:
+        path = out / 'data' / filename
+        text = json.dumps(payload, ensure_ascii=False, indent=2) + '\n'
+        if path.read_text() != text:
+            path.write_text(text)
     sbf = json.loads((out / 'data/multiselect-sbf.json').read_text())
     assert sbf['dataset_sha256'] == data['dataset_sha256']
     for model in data['models']:

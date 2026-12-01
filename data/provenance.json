@@ -24,7 +24,7 @@
     "intern"
   ],
   "model_metadata_checked_at": "2026-12-01",
-  "display_policy_sha256": "4b64cc8c3b1590c2da000fca222a98952111549e5b0721111f2723249ffabea1",
+  "display_policy_sha256": "e79ba90f806c9417a457b350413aca90cf1ab55c275c8d71ac3e90e981343e32",
   "examples": "Three unmodified examples per category from the current 5,448-row release, with complementary sources, subcategories, and label types. No historical model response is attached.",
   "inference_policy": {
     "id": "single-step-decision-v1",
