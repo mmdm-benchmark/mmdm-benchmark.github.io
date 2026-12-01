@@ -1,7 +1,7 @@
 {
   "version": "mmdm-v2",
   "dataset_sha256": "2c8768779c875b995da0d10e70b6c9dd687e73cf0d27063b07e0347759e1c6d1",
-  "snapshot_at": "2026-11-20T15:51:25.855673+08:00",
+  "snapshot_at": "2026-12-01T15:39:48.877556+08:00",
   "source_snapshot_at": "2026-11-13T22:12:18.057807+08:00",
   "sources": {
     "docs/reports/mmdm-v2-baselines-20261020/comparison.json": "3ece0c239e8caabe075d512f5909242bd3afccdda096f055d0b61a2f992018ff",
@@ -16,14 +16,15 @@
     "soft": "per-model native valid full-distribution Brier; no hard Brier or soft accuracy"
   },
   "representative_models": [
-    "pplx12",
     "jev",
-    "microsoft",
-    "intern",
-    "openjev"
+    "pplx-decider-v1.3",
+    "microsoft-decision-1.1",
+    "gemini-decision-1",
+    "lightdecision-1-27b",
+    "intern"
   ],
-  "model_metadata_checked_at": "2026-10-31",
-  "display_policy_sha256": "cb22ff32e5e855d479a0c4caa49c0d1064da120e4a30f143f5bc281438b7e9d4",
+  "model_metadata_checked_at": "2026-12-01",
+  "display_policy_sha256": "4b64cc8c3b1590c2da000fca222a98952111549e5b0721111f2723249ffabea1",
   "examples": "Three unmodified examples per category from the current 5,448-row release, with complementary sources, subcategories, and label types. No historical model response is attached.",
   "inference_policy": {
     "id": "single-step-decision-v1",
@@ -154,6 +155,40 @@
         "identity.json": "3fb79e99710ec9bbd1cd1801d45ab6626151e696422a4191d686876e589727b0",
         "predictions.jsonl": "5c3719d4a96682d6f47af3ce400738733f199ddd701570c5cc6d4b8d3d091323",
         "verification.json": "0d877366ec1e57019291b9cb75af4cb363f942929a8bd76bb35b5d3947430097"
+      },
+      "verification_passed": true
+    },
+    "lightdecision-1-4b": {
+      "path": "data/supplemental/lightdecision-1-4b.json",
+      "sha256": "10f703a733592bc628d448d4811340a3a4c8c206e8bfdfc075bc21f9cb02ff43",
+      "completed_at": "2026-11-23T01:15:49.623219+08:00",
+      "model": "shenjunhao/lightdecision-1-4b",
+      "endpoint": "local://lightdecision",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "summary.json": "35c636dfad713e9d61b553a35208af691a87c325e676ed51930680f9602d0f04",
+        "identity.json": "30d180121953eb324cbee2e37c004a8861d254b3ec55f1c05d569e754253feb5",
+        "predictions.jsonl": "834e4d620ec0d572ad9f7d18116b121002b2f30bf81e40deac4fa6303081ead2",
+        "independent-verification.json": "b4ba590a085c5b015efad794ebe93b5b0c3afb442533a2e77803ecc2fcec4c4e",
+        "scored.jsonl": "ebb97cf0a8029d03e27b8f87cb42f2e5a9902f6139c15b5d417a0bfa1aa80fa4",
+        "upload_plan": "5eb8e76f385d95af4a4e8376a56a6950f927357e45157673f147d47dea5d8841"
+      },
+      "verification_passed": true
+    },
+    "lightdecision-1-27b": {
+      "path": "data/supplemental/lightdecision-1-27b.json",
+      "sha256": "e5d883abb830ccb64f2ec11f8de83a9c235e6be99ece881fdabbdb3fb2953c12",
+      "completed_at": "2026-11-24T19:29:22.120516+08:00",
+      "model": "shenjunhao/lightdecision-1-27b",
+      "endpoint": "local://lightdecision",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "summary.json": "921b8ce4df4e0b5145fb48e3b5410058e9e2d1f76dab9ac81326e0478d9cf34b",
+        "identity.json": "8b4a2fa862792b6e6bf38ebd83c0e476751f8a7deb510ddac245929c8bd90907",
+        "predictions.jsonl": "12cc6ec4979e5c505e8b2d67bb411c61e2f2efbea85d74f2260e685562d0ca1d",
+        "independent-verification.json": "d47bb755f85546db1f96132fcd6e9f95bc97f6deba8d56c6d8ee2399e049f573",
+        "scored.jsonl": "b03532acea2dfaaf4fa157f4e4605773aef515b1283e5f3b09653613b79a2e12",
+        "upload_plan": "5eb8e76f385d95af4a4e8376a56a6950f927357e45157673f147d47dea5d8841"
       },
       "verification_passed": true
     }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-31",
+  "checked_at": "2026-12-01",
   "hidden_model_ids": [
     "tiny",
     "27b",
@@ -9,11 +9,12 @@
     "diffusion"
   ],
   "representative_models": [
-    "pplx12",
     "jev",
-    "microsoft",
-    "intern",
-    "openjev"
+    "pplx-decider-v1.3",
+    "microsoft-decision-1.1",
+    "gemini-decision-1",
+    "lightdecision-1-27b",
+    "intern"
   ],
   "size_convention": "Reported nominal model or backbone size in billions; MoE ranges use total, not active, parameters.",
   "access_convention": "Open source: public model/adapter weights and inference implementation; closed source: hosted model without a public checkpoint.",
@@ -340,9 +341,31 @@
       "provider": "Perplexity",
       "checked_at": "2026-11-20",
       "license": "apache-2.0"
+    },
+    "lightdecision-1-4b": {
+      "access": "open",
+      "parameters_b": 4,
+      "active_parameters_b": null,
+      "source": "https://huggingface.co/shenjunhao/lightdecision-1-4b",
+      "implementation_source": "https://github.com/LightDecision/lightdecision-1",
+      "size_basis": "released model scale",
+      "provider": "LightDecision",
+      "checked_at": "2026-12-01",
+      "public_manifest_sha256": "8cb0eae1280be4f73051cc490f27df9b0d0bee51aaa1c60879e37220c01e8b04"
+    },
+    "lightdecision-1-27b": {
+      "access": "open",
+      "parameters_b": 27,
+      "active_parameters_b": null,
+      "source": "https://huggingface.co/shenjunhao/lightdecision-1-27b",
+      "implementation_source": "https://github.com/LightDecision/lightdecision-1",
+      "size_basis": "released model scale",
+      "provider": "LightDecision",
+      "checked_at": "2026-12-01",
+      "public_manifest_sha256": "335b094c9d1b8a39028966189054ea8d832f4dab72a6e2838c543649f3edf243"
     }
   },
-  "results_updated_at": "2026-11-20T15:51:25.855673+08:00",
+  "results_updated_at": "2026-12-01T15:39:48.877556+08:00",
   "inference_policy": {
     "id": "single-step-decision-v1",
     "criterion": "A native model call returns candidate probabilities directly in one decision step: direct scoring or a single decoding step, without generated reasoning, adaptive thinking, or generation of a textual probability vector.",
@@ -362,6 +385,8 @@
     "data/supplemental/heygen-decision-1-turbo.json",
     "data/supplemental/heygen-decision-1.json",
     "data/supplemental/pplx-decider-flash-v1.3.json",
-    "data/supplemental/pplx-decider-v1.3.json"
+    "data/supplemental/pplx-decider-v1.3.json",
+    "data/supplemental/lightdecision-1-4b.json",
+    "data/supplemental/lightdecision-1-27b.json"
   ]
 }

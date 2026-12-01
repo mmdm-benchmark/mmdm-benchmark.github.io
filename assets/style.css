@@ -40,3 +40,5 @@
 @media(max-width:580px){.calibration-tabs[role=tablist] button{padding:7px 9px;font-size:12px}.label-stat{gap:16px}.label-donut{width:120px;height:120px}.label-row{gap:7px}}
 
 .label-row .select-term{white-space:nowrap}
+
+.citation-section h2{text-align:left}.citation-section>p{color:#59625c;margin-bottom:22px}.citation-bib{margin:0;padding:24px 28px;border:1px solid #deded8;border-radius:6px;background:#fafaf8;color:#535e57;font:14px/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}.citation-bib code{font:inherit}@media(max-width:580px){.citation-bib{padding:18px 16px;font-size:12px}}

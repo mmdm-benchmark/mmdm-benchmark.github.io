@@ -156,12 +156,12 @@ def main():
      expected=sum(b['n']*abs(b['confidence']-b['target']) for b in bins if b['n'])/stats['n']
      assert abs(expected-stats['ece'])<1e-10
   calibration['views'][mode]={'common_n':view['common_n'],'ids_sha256':view['ids_sha256'],'models':selected}
- assert all(key in visible for key in policy['representative_models'])
  data={'version':'mmdm-v2','total':total,'single':counts['hard_single'],'set':counts['hard_set'],'soft':counts['soft'],'score':comp['score'],'score_single':sum(c['single'] for c in categories if c['id']=='score_rubric'),'score_soft':sum(c['soft'] for c in categories if c['id']=='score_rubric'),
   'sources':len(summary['distribution']['sources']),'subcategories':len({(r['category'],r['task_subcategory']) for r in rows}),'parents':validation['independent_parents'],
   'snapshot_date':stamp.strftime('%B %d, %Y'),'snapshot_time':stamp.strftime('%Y-%m-%d %H:%M HKT'),'dataset_sha256':comp['dataset_sha256'],
   'categories':categories,'models':models,'pending':pending,'calibration':calibration,'length_profile':summary['length_profile'],'option_counts':[{'options':k,'total':options[k]} for k in sorted(options)],'examples':examples,'provenance':provenance}
  merge_supplements(data,out,policy)
+ assert all(key in {m['id'] for m in data['models']} for key in policy['representative_models'])
  provenance=data['provenance']
  # The distributions and figures are generated from the same exported data as the table.
  (out/'data').mkdir(exist_ok=True)

@@ -108,6 +108,7 @@ def merge_supplements(data, root, policy):
         timestamps += [s['completed_at'] for s in provenance.get('supplemental_results', {}).values()]
         stamp = max(map(datetime.fromisoformat, timestamps)).astimezone(ZoneInfo('Asia/Hong_Kong'))
         provenance['snapshot_at'] = stamp.isoformat()
+        provenance['representative_models'] = list(policy['representative_models'])
         provenance['display_policy_sha256'] = sha(root / 'config/model-display.json')
         provenance['model_metadata_checked_at'] = policy['checked_at']
         data['snapshot_date'] = stamp.strftime('%B %d, %Y')
