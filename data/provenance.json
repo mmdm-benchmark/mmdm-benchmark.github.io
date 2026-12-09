@@ -1,7 +1,7 @@
 {
   "version": "mmdm-v2",
   "dataset_sha256": "2c8768779c875b995da0d10e70b6c9dd687e73cf0d27063b07e0347759e1c6d1",
-  "snapshot_at": "2026-12-01T15:39:48.877556+08:00",
+  "snapshot_at": "2026-12-09T14:12:55.678379+08:00",
   "source_snapshot_at": "2026-11-13T22:12:18.057807+08:00",
   "sources": {
     "docs/reports/mmdm-v2-baselines-20261020/comparison.json": "3ece0c239e8caabe075d512f5909242bd3afccdda096f055d0b61a2f992018ff",
@@ -21,10 +21,10 @@
     "microsoft-decision-1.1",
     "gemini-decision-1",
     "lightdecision-1-27b",
-    "intern"
+    "wemm-release"
   ],
-  "model_metadata_checked_at": "2026-12-01",
-  "display_policy_sha256": "e79ba90f806c9417a457b350413aca90cf1ab55c275c8d71ac3e90e981343e32",
+  "model_metadata_checked_at": "2026-12-09",
+  "display_policy_sha256": "cd57f8542343b2981d697f8d6b00e1bedbf7ca10b89b4ef606d6f9afe49c2d31",
   "examples": "Three unmodified examples per category from the current 5,448-row release, with complementary sources, subcategories, and label types. No historical model response is attached.",
   "inference_policy": {
     "id": "single-step-decision-v1",
@@ -40,7 +40,7 @@
   "supplemental_results": {
     "gpt6-luna": {
       "path": "data/supplemental/gpt6-luna-decisions.json",
-      "sha256": "96edc8299163510bea9b781eadf93ed515e7405b679ad74545f18996add19f2b",
+      "sha256": "5acd2e1c6ed7c9f5d5be986ce7aeb01641f58a03bb35189ff0d279dd12f68927",
       "completed_at": "2026-11-10T01:54:18.671139+00:00",
       "model": "gpt-6-luna",
       "endpoint": "https://api.openai.com/v1/decisions",
@@ -189,6 +189,80 @@
         "independent-verification.json": "d47bb755f85546db1f96132fcd6e9f95bc97f6deba8d56c6d8ee2399e049f573",
         "scored.jsonl": "b03532acea2dfaaf4fa157f4e4605773aef515b1283e5f3b09653613b79a2e12",
         "upload_plan": "5eb8e76f385d95af4a4e8376a56a6950f927357e45157673f147d47dea5d8841"
+      },
+      "verification_passed": true
+    },
+    "wemm-release": {
+      "path": "data/supplemental/wemm-release.json",
+      "sha256": "9e8be3e75890544a2d0c9244e4f586119ba3af675658ed55d409b305610bfbb7",
+      "completed_at": "2026-12-08T15:30:55.684417+08:00",
+      "model": "WeMM-Decision-27B",
+      "endpoint": "https://huggingface.co/datasets/Rover00/WeMM-Decision-27B-Eval-Results/tree/8f4c5b7b601155bb594fa10c4a3435e50de4faee/mmdm",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "bbdc7f541ff410c41543319aa33a2ff5a083a978ef1d40bf0a4a391c74fbc5d9",
+        "summary.json": "a96cccf9674c9cefd91743eb44bc947b0552c2ffcad6a2c651e93b2a398e9161",
+        "audit.json": "4ca9720877b0723357ec07ddb3a90b5984f42a10ff4dc7382b255224fb825afb"
+      },
+      "verification_passed": true
+    },
+    "d1.3-ultra": {
+      "path": "data/supplemental/d1.3-ultra.json",
+      "sha256": "d57a807bd9725472357534edbbfd1ec7b28b5b515dd62b3ae2a39456516a6226",
+      "completed_at": "2026-12-08T15:42:15.212157+08:00",
+      "model": "liquid/d1.3-ultra",
+      "endpoint": "https://openrouter.ai/api/alpha/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "7aa58909afe4d3d67843ad8ab681c8809abac859c68ae9bfca98af17aa5025ff",
+        "verification.json": "8b9a9990341f2b518e9f455e03032329414d8efdfa8a4210076f7b8d378d0b63",
+        "identity.json": "ceb9b85def79074b02e708388b8cef13faa11750724235b811055423ccf3ccbd",
+        "results.json": "16e4a7317695d30e73127a5d352e481fe2f4ec707fedffbc284465d15d96de05"
+      },
+      "verification_passed": true
+    },
+    "lingdt-decision-fast-1.0": {
+      "path": "data/supplemental/lingdt-decision-fast-1.0.json",
+      "sha256": "dab4a103f182d3c9ddd17657a7016cd34fa9745d62c1455742e3945bd52934df",
+      "completed_at": "2026-12-09T09:02:45.411282+08:00",
+      "model": "antdigital/lingdt-decision-fast-1.0:free",
+      "endpoint": "https://openrouter.ai/api/alpha/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "d051621c2d982ce79240340c55883b87741d0c36e401e0e933f459eb9a10b040",
+        "verification.json": "376a655a688b3dee39b5d6516b784a6cc5fed22b8a21d07574df4607d27006f3",
+        "identity.json": "aff59e73b4d6852273c499f84380a44827b23a0199c50e45e4e7e1f7c8761f16",
+        "results.json": "16e4a7317695d30e73127a5d352e481fe2f4ec707fedffbc284465d15d96de05"
+      },
+      "verification_passed": true
+    },
+    "groundhog-1": {
+      "path": "data/supplemental/groundhog-1.json",
+      "sha256": "bd56b19663a6587c79b844111b45d4254cd2f2b063b3b8b39b2c42ec757644e7",
+      "completed_at": "2026-12-08T16:48:34.976501+08:00",
+      "model": "baseten/groundhog-1",
+      "endpoint": "https://openrouter.ai/api/alpha/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "3fb7561389af7fc3469ee773fa4479e7f9d1b99859017624f65f9930e67f1543",
+        "verification.json": "1d9c470ae23ffdcde68414e6ad1a72b0c57da5731def84685f99f85b0019fa8c",
+        "identity.json": "a21804c602a1eb88df30dd12d6a61ee69382173d29b08f9321f53af2ceecd402",
+        "results.json": "16e4a7317695d30e73127a5d352e481fe2f4ec707fedffbc284465d15d96de05"
+      },
+      "verification_passed": true
+    },
+    "bison-1": {
+      "path": "data/supplemental/bison-1.json",
+      "sha256": "8aa6605700cba399cbd91d9e5bf4a608c7150e81c2da0029e72d8c92ef2cba73",
+      "completed_at": "2026-12-09T13:17:13.719446+08:00",
+      "model": "baseten/bison-1",
+      "endpoint": "https://openrouter.ai/api/alpha/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "f6062afd5ce83a7ebce406e4a405baec2a777d38b45ef60b9aa362eb0eaa835f",
+        "verification.json": "6314970dd143b493a8f7b56903b513050b63a7183231cb1434e1fdab01aca2ea",
+        "identity.json": "74e36b52c7ef763c2d65b045e1983cb685de01ce054319fc1b33bc898e6efb94",
+        "results.json": "16e4a7317695d30e73127a5d352e481fe2f4ec707fedffbc284465d15d96de05"
       },
       "verification_passed": true
     }

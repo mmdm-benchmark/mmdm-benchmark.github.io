@@ -13,6 +13,7 @@ def build_page(out):
     # Keep model colors consistent across charts and future snapshot rebuilds.
     for model in data['models']:
         model['color'] = policy.get('model_colors', {}).get(model['id'], model['color'])
+        model['name'] = policy.get('display_names', {}).get(model['id'], model['name'])
     data['provenance']['display_policy_sha256'] = hashlib.sha256(policy_path.read_bytes()).hexdigest()
     for filename, payload in [('benchmark.json', data), ('provenance.json', data['provenance'])]:
         path = out / 'data' / filename

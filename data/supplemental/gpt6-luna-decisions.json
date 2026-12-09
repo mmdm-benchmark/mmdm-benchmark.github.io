@@ -3796,7 +3796,8 @@
         "gemini-decision-1": "f44d70afa51e600a037d94669736da32457aeeae622e832751b29fb7ed2f86b8"
       },
       "accepted_base_ids_sha256": [
-        "94bee80f46a3aae3c435e9ef8bc9caf34a48093ee5bda5b317072f42d6081b1a"
+        "94bee80f46a3aae3c435e9ef8bc9caf34a48093ee5bda5b317072f42d6081b1a",
+        "3e2165623ab8a082f9cfae100541960a7d34634ed4ecf48b4b60a66149b52912"
       ]
     },
     "soft": {
@@ -6450,7 +6451,8 @@
         "gemini-decision-1": "8614473dcd96e8e38c829cdd05910d7c18a41f725e659c686ec566b425652e40"
       },
       "accepted_base_ids_sha256": [
-        "7a92f9920ba1ae075347ef8611d9d3690c7a26815439e17f461282eccb2b88a5"
+        "7a92f9920ba1ae075347ef8611d9d3690c7a26815439e17f461282eccb2b88a5",
+        "bb9d5e6a7b3d3b1265509fcf72442246b4269c38018865d05df288c9cbff05da"
       ]
     }
   }

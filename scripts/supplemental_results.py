@@ -50,7 +50,13 @@ def merge_supplements(data, root, policy):
         summary = extra['summary']
         assert extra['schema_version'] == 1
         assert extra['verification']['passed']
-        assert extra['dataset_sha256'] == summary['identity']['dataset_sha256'] == data['dataset_sha256']
+        assert extra['dataset_sha256'] == data['dataset_sha256']
+        source_dataset = summary['identity']['dataset_sha256']
+        if source_dataset != data['dataset_sha256']:
+            alignment = extra['dataset_alignment']
+            assert alignment['passed'] and alignment['rows'] == data['total']
+            assert alignment['source_sha256'] == source_dataset
+            assert alignment['target_sha256'] == data['dataset_sha256']
         assert summary['processed'] == summary['planned'] == data['total'] and summary['pending'] == 0
         overall = metrics(summary['overall'])
         assert (overall['single_n'], overall['set_n']) == (data['single'], data['set'])
