@@ -181,7 +181,7 @@ def main():
         sbf.setdefault('supplemental_source_sha256', {})[key] = source_hashes['predictions.jsonl']
         validations[key] = dict(origin=origin, rows=5448, metrics=dict(single=summary['overall']['hard_single']['accuracy_all'],
             set=summary['overall']['hard_set']['accuracy_all'], soft=summary['overall']['soft_brier']['mean']), sbf=sbf_value)
-    policy.setdefault('display_names', {})['wemm'] = 'WeMM-Decision 27B Preview'
+    policy.setdefault('display_names', {})['wemm'] = 'WeMM-JEV 27B Preview'
     policy['representative_models'] = ['jev', 'pplx-decider-v1.3', 'microsoft-decision-1.1', 'gemini-decision-1', 'lightdecision-1-27b', 'wemm-release']
     policy['results_updated_at'] = datetime.now(ZoneInfo('Asia/Hong_Kong')).isoformat()
     policy['checked_at'] = '2026-12-09'

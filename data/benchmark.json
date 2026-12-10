@@ -5000,7 +5000,7 @@
     },
     {
       "id": "wemm",
-      "name": "WeMM-Decision 27B Preview",
+      "name": "WeMM-JEV 27B Preview",
       "url": "https://huggingface.co/Rover00/WeMM-JEV",
       "metadata": {
         "access": "open",
