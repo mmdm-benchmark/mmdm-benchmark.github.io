@@ -5000,7 +5000,7 @@
     },
     {
       "id": "wemm",
-      "name": "WeMM-JEV 27B Preview",
+      "name": "WeMM-Decision 27B Preview",
       "url": "https://huggingface.co/Rover00/WeMM-JEV",
       "metadata": {
         "access": "open",
@@ -7365,7 +7365,7 @@
     },
     {
       "id": "wemm-release",
-      "name": "WeMM-JEV 27B",
+      "name": "WeMM-Decision 27B",
       "url": "https://huggingface.co/tencent/WeMM-Decision-27B",
       "metadata": {
         "access": "open",

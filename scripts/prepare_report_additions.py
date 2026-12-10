@@ -74,7 +74,7 @@ def main():
     assert report['dataset_sha256'] == data['dataset_sha256']
     reports = {m['key']: m for m in report['models']}
     specs = [
-        ('wemm-release', 'WeMM-JEV 27B', 'https://huggingface.co/tencent/WeMM-Decision-27B', 'open', 27, None, 'Tencent', '#AA7165'),
+        ('wemm-release', 'WeMM-Decision 27B', 'https://huggingface.co/tencent/WeMM-Decision-27B', 'open', 27, None, 'Tencent', '#AA7165'),
         ('d1.3-ultra', 'Liquid-d1.3-Ultra', 'https://openrouter.ai/liquid/d1.3-ultra', 'closed', None, None, 'Liquid AI', '#6D7448'),
         ('lingdt-decision-fast-1.0', 'LingDT Decision Fast 1.0', 'https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0', 'open', 7.9, 1.3, 'Ant Digital', '#9B647F'),
         ('groundhog-1', 'Baseten Groundhog 1', 'https://huggingface.co/baselabs/groundhog-1', 'open', 26, 4, 'Baseten', '#90704B'),
@@ -181,7 +181,7 @@ def main():
         sbf.setdefault('supplemental_source_sha256', {})[key] = source_hashes['predictions.jsonl']
         validations[key] = dict(origin=origin, rows=5448, metrics=dict(single=summary['overall']['hard_single']['accuracy_all'],
             set=summary['overall']['hard_set']['accuracy_all'], soft=summary['overall']['soft_brier']['mean']), sbf=sbf_value)
-    policy.setdefault('display_names', {})['wemm'] = 'WeMM-JEV 27B Preview'
+    policy.setdefault('display_names', {})['wemm'] = 'WeMM-Decision 27B Preview'
     policy['representative_models'] = ['jev', 'pplx-decider-v1.3', 'microsoft-decision-1.1', 'gemini-decision-1', 'lightdecision-1-27b', 'wemm-release']
     policy['results_updated_at'] = datetime.now(ZoneInfo('Asia/Hong_Kong')).isoformat()
     policy['checked_at'] = '2026-12-09'
