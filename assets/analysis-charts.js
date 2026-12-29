@@ -81,7 +81,8 @@ function renderSetDiagnostics() {
  });
  models.forEach((m,i)=>{
   const y=first+i*step,ds=m.set_diagnostics;
-  s+=svgText(compact?38:248,compact?y-20:y+5,[m.name],`text-anchor="${compact?'start':'end'}" class="set-model-name"`);
+  const nameStyle=!compact&&m.name.length>30?' style="font-size:16px"':'';
+  s+=svgText(compact?38:248,compact?y-20:y+5,[m.name],`text-anchor="${compact?'start':'end'}" class="set-model-name"${nameStyle}`);
   [ds.exact.accuracy_all,ds.sbf.mean].forEach((value,j)=>{
    const [l,r,labelX]=columns[j],n=j?ds.sbf.n:ds.exact.rows;
    const label=`${m.name} · ${j?'SB-F (native)':'Multi-select accuracy (all tasks)'}: ${value==null?'not available':j?value.toFixed(4):pct(value)} · n = ${num(n)}`;

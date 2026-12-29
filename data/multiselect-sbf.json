@@ -230,6 +230,36 @@
       "n": 605,
       "mean": 0.1594488399352522,
       "diagnostics_sha256": "c7de812b5306ea93bc5c06320e4f31e5503c7e44e95a00de13243366eda449b0"
+    },
+    "subq-snap-1.3": {
+      "n": 605,
+      "mean": 0.1839452914060493,
+      "diagnostics_sha256": "423d7a0f49918d0f12d441ccb8297ce2b3361f4c9d689c9f02a9c3cda53b39b9"
+    },
+    "sage2": {
+      "n": 154,
+      "mean": 0.22283593594257542,
+      "diagnostics_sha256": "43cca8b3ea306145a43ca4324d4da3799f67e3e6b6080b2541a3d82aecb23c22"
+    },
+    "jev-1.16": {
+      "n": 605,
+      "mean": 0.19723773795003827,
+      "diagnostics_sha256": "263b66bc1dd83ca43975eb5ab89c247422ad6de177c00c157be0f26ff9b0d1e7"
+    },
+    "raven-1": {
+      "n": 407,
+      "mean": 0.06477959548164823,
+      "diagnostics_sha256": "1c35bff2b83edffe18f760ea599e80336448763fa4a17c41019438ef1afd9203"
+    },
+    "nemotron-3.5-decision-8b": {
+      "n": 605,
+      "mean": 0.12220006193714245,
+      "diagnostics_sha256": "1762a1073d419a38b46e715f4165596ea08bd2939b4df86420d01b2c5020359d"
+    },
+    "gemini-decision-2": {
+      "n": 605,
+      "mean": 0.17990859542574794,
+      "diagnostics_sha256": "b1afc4ab5ca17a86a7b076b85fd897c83c01b34fe3eb98e793fceadc126c240e"
     }
   },
   "supplemental_source_sha256": {
@@ -237,6 +267,12 @@
     "d1.3-ultra": "7aa58909afe4d3d67843ad8ab681c8809abac859c68ae9bfca98af17aa5025ff",
     "lingdt-decision-fast-1.0": "d051621c2d982ce79240340c55883b87741d0c36e401e0e933f459eb9a10b040",
     "groundhog-1": "3fb7561389af7fc3469ee773fa4479e7f9d1b99859017624f65f9930e67f1543",
-    "bison-1": "f6062afd5ce83a7ebce406e4a405baec2a777d38b45ef60b9aa362eb0eaa835f"
+    "bison-1": "f6062afd5ce83a7ebce406e4a405baec2a777d38b45ef60b9aa362eb0eaa835f",
+    "subq-snap-1.3": "b66e5d9f927de350d8abd5599364cbc7536082bd27a4468cc37de803a5ac80bc",
+    "sage2": "c3079d6ced4760186164eceeef437bf6aa94ab1cac18a252266e287d20b12512",
+    "jev-1.16": "b37ea3830902d3f01b63ef973d6c606ac773ccedc4854777ca0e395ceb21bc5e",
+    "raven-1": "4da0f9c89c372cbf2335ddfc6a9e7a35b2a28e1423ecf320b9059783af582f5c",
+    "nemotron-3.5-decision-8b": "55611d9ab2ecfe3e1185bc3b8d6715f471d3ca43d2344bbd8b7eb912666d533f",
+    "gemini-decision-2": "16b9e9af30c58e4d92b66de52d7d3186ea359a5a59c8c3b0f0c4fc847ff55f6b"
   }
 }

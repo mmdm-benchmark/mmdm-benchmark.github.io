@@ -1,7 +1,7 @@
 {
   "version": "mmdm-v2",
   "dataset_sha256": "2c8768779c875b995da0d10e70b6c9dd687e73cf0d27063b07e0347759e1c6d1",
-  "snapshot_at": "2026-12-09T14:12:55.678379+08:00",
+  "snapshot_at": "2026-12-29T17:12:14.135621+08:00",
   "source_snapshot_at": "2026-11-13T22:12:18.057807+08:00",
   "sources": {
     "docs/reports/mmdm-v2-baselines-20261020/comparison.json": "3ece0c239e8caabe075d512f5909242bd3afccdda096f055d0b61a2f992018ff",
@@ -23,8 +23,8 @@
     "lightdecision-1-27b",
     "wemm-release"
   ],
-  "model_metadata_checked_at": "2026-12-09",
-  "display_policy_sha256": "cd57f8542343b2981d697f8d6b00e1bedbf7ca10b89b4ef606d6f9afe49c2d31",
+  "model_metadata_checked_at": "2026-12-29",
+  "display_policy_sha256": "540bbaad398a002387fe895971e28201b5c82873942e716768a5c6856dd94bc9",
   "examples": "Three unmodified examples per category from the current 5,448-row release, with complementary sources, subcategories, and label types. No historical model response is attached.",
   "inference_policy": {
     "id": "single-step-decision-v1",
@@ -40,7 +40,7 @@
   "supplemental_results": {
     "gpt6-luna": {
       "path": "data/supplemental/gpt6-luna-decisions.json",
-      "sha256": "5acd2e1c6ed7c9f5d5be986ce7aeb01641f58a03bb35189ff0d279dd12f68927",
+      "sha256": "5c7f8642dbf62fa7ba30b3630153393a68cf77fba1c5b3e5eba37464d4868de1",
       "completed_at": "2026-11-10T01:54:18.671139+00:00",
       "model": "gpt-6-luna",
       "endpoint": "https://api.openai.com/v1/decisions",
@@ -194,7 +194,7 @@
     },
     "wemm-release": {
       "path": "data/supplemental/wemm-release.json",
-      "sha256": "9e8be3e75890544a2d0c9244e4f586119ba3af675658ed55d409b305610bfbb7",
+      "sha256": "f0b9cb6ba8d485d2365351dfb49eaf0bc55712fa406fc0745416e9d12dea740b",
       "completed_at": "2026-12-08T15:30:55.684417+08:00",
       "model": "WeMM-Decision-27B",
       "endpoint": "https://huggingface.co/datasets/Rover00/WeMM-Decision-27B-Eval-Results/tree/8f4c5b7b601155bb594fa10c4a3435e50de4faee/mmdm",
@@ -263,6 +263,102 @@
         "verification.json": "6314970dd143b493a8f7b56903b513050b63a7183231cb1434e1fdab01aca2ea",
         "identity.json": "74e36b52c7ef763c2d65b045e1983cb685de01ce054319fc1b33bc898e6efb94",
         "results.json": "16e4a7317695d30e73127a5d352e481fe2f4ec707fedffbc284465d15d96de05"
+      },
+      "verification_passed": true
+    },
+    "subq-snap-1.3": {
+      "path": "data/supplemental/subq-snap-1.3.json",
+      "sha256": "212aa8c651a198fca78404ae79b78a576331a896721e2395f6710ca5939757f6",
+      "completed_at": "2026-12-23T16:27:39.962128+08:00",
+      "model": "subquadratic/subq-snap-1.3",
+      "endpoint": "https://openrouter.ai/api/v1/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "b66e5d9f927de350d8abd5599364cbc7536082bd27a4468cc37de803a5ac80bc",
+        "verification.json": "cfb9843c7aa138c9e4bde36846eb621fb792beea21a6394f558f3219c0a10e03",
+        "identity.json": "ab811bd017a1f55733b3cada460dbb50e755632d35a0cd65d01b2c33c74f8ce3",
+        "summary.json": "ac9ce20d41956360e1e41347cc6ab5a25e9870801b59660151e48042eac488c3",
+        "comparison.json": "ea3c67e4a48a1ffa50d03aee3b6c4c6f264504dac5f060342f488b69ebd00930"
+      },
+      "verification_passed": true
+    },
+    "sage2": {
+      "path": "data/supplemental/sage2.json",
+      "sha256": "7f3e19deef36cbad508a94478c7001c38093b5ac15e0682e6b9a8c43658f7528",
+      "completed_at": "2026-12-23T16:38:17.457266+08:00",
+      "model": "levanto/sage2",
+      "endpoint": "https://openrouter.ai/api/v1/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "c3079d6ced4760186164eceeef437bf6aa94ab1cac18a252266e287d20b12512",
+        "verification.json": "4bee4c6af4f8f6c06aa4978b073fa860cba5ddfb4528152e9f64f4b777542e11",
+        "identity.json": "7c2591715e76248deb2a738b40abe39b67838131daa64f99477bbca2cb05316a",
+        "summary.json": "60af834b8b8147d12079108bd42aaa7f86a4830886e4a62eacf2bfe7bfe1b6f0",
+        "comparison.json": "ea3c67e4a48a1ffa50d03aee3b6c4c6f264504dac5f060342f488b69ebd00930"
+      },
+      "verification_passed": true
+    },
+    "jev-1.16": {
+      "path": "data/supplemental/jev-1.16.json",
+      "sha256": "01ef84e8150978ac310e50693bef7749ea7f1a9b84d78ac2db7a41266ba6d64a",
+      "completed_at": "2026-12-23T16:25:38.915586+08:00",
+      "model": "typesafe/jev-1.16",
+      "endpoint": "https://openrouter.ai/api/v1/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "b37ea3830902d3f01b63ef973d6c606ac773ccedc4854777ca0e395ceb21bc5e",
+        "verification.json": "4dc99e6f68c9de9fd814c0d5ccd51a6f3aa16a53e659451d3f7ced372397b82c",
+        "identity.json": "4e003217517bb65743e28e34892b0f4eba502af734ae8b292ad3c463517eb7a6",
+        "summary.json": "fa8d91adffbda89762286f8e149312db492ccb9b9c81d1b90eed338b16556cfe",
+        "comparison.json": "ea3c67e4a48a1ffa50d03aee3b6c4c6f264504dac5f060342f488b69ebd00930"
+      },
+      "verification_passed": true
+    },
+    "raven-1": {
+      "path": "data/supplemental/raven-1.json",
+      "sha256": "b36cf4d2dc4b0e850b282be3b36297e6e5554f7500e6e931445da5546a78d5eb",
+      "completed_at": "2026-12-23T18:19:24.167314+08:00",
+      "model": "langchain/raven-1:free",
+      "endpoint": "https://openrouter.ai/api/v1/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "4da0f9c89c372cbf2335ddfc6a9e7a35b2a28e1423ecf320b9059783af582f5c",
+        "verification.json": "a74f520e71c564d14baf69ef279687e2d46d1e6fd8da35c05c602a6c46172f53",
+        "identity.json": "2e9d81dbd121726d8f6693a869893bb0a9d4beecfc080474201d4215720ef005",
+        "summary.json": "640175ed27c918337e50490915ff5bd76b3a71351b9c2ff5ca1c67484a5468e3",
+        "comparison.json": "ea3c67e4a48a1ffa50d03aee3b6c4c6f264504dac5f060342f488b69ebd00930"
+      },
+      "verification_passed": true
+    },
+    "nemotron-3.5-decision-8b": {
+      "path": "data/supplemental/nemotron-3.5-decision-8b.json",
+      "sha256": "e970be4221e7e468d2bfd73e5e04bda151b124dd3c32c26ae3b5e099c1f69e4b",
+      "completed_at": "2026-12-23T16:29:25.436663+08:00",
+      "model": "nvidia/nemotron-3.5-decision-8b",
+      "endpoint": "https://openrouter.ai/api/v1/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "55611d9ab2ecfe3e1185bc3b8d6715f471d3ca43d2344bbd8b7eb912666d533f",
+        "verification.json": "10f02da50ebc7acc1b263ded5738cb2e446d85977f1e4f799c6a4eb121628380",
+        "identity.json": "f3e618fd124ea9f648457e1f6a4b63d72c3cab41ea197dad8aeb0f52617bd8fe",
+        "summary.json": "480209158e2cbac6d0607ff6847fb9cf4e43a3bd1823036655742590d4a427e5",
+        "comparison.json": "ea3c67e4a48a1ffa50d03aee3b6c4c6f264504dac5f060342f488b69ebd00930"
+      },
+      "verification_passed": true
+    },
+    "gemini-decision-2": {
+      "path": "data/supplemental/gemini-decision-2.json",
+      "sha256": "7f19c1f70e5836381b535674a3ebc031297b5f0482068b13d16ddabddfe822b9",
+      "completed_at": "2026-12-29T16:20:55.614307+08:00",
+      "model": "gemini-decision-2",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/decisions",
+      "protocol": "mmdm-state-head-tail-v1",
+      "source_sha256": {
+        "predictions.jsonl": "16b9e9af30c58e4d92b66de52d7d3186ea359a5a59c8c3b0f0c4fc847ff55f6b",
+        "verification.json": "06f0c61db41976dcd1fb328979fb9b0e9fbf966bbc0ec51e8e28f1503667a532",
+        "identity.json": "080e4d0c5f88f2a26d571225e86f33e0f7613589760fb71dc3a851f895641298",
+        "summary.json": "9b13c4f372d1cceb593de50ae4f72e140e10c9d2ee37875e87f87d05716648dc",
+        "comparison.json": "ea3c67e4a48a1ffa50d03aee3b6c4c6f264504dac5f060342f488b69ebd00930"
       },
       "verification_passed": true
     }

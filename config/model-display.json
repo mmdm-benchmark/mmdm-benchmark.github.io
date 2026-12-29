@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-29",
   "hidden_model_ids": [
     "tiny",
     "27b",
@@ -410,9 +410,63 @@
       "provider": "Baseten",
       "size_basis": "reported model/backbone scale",
       "checked_at": "2026-12-09"
+    },
+    "subq-snap-1.3": {
+      "access": "closed",
+      "parameters_b": null,
+      "active_parameters_b": null,
+      "source": "https://openrouter.ai/subquadratic/subq-snap-1.3",
+      "provider": "Subquadratic",
+      "size_basis": "undisclosed",
+      "checked_at": "2026-12-29"
+    },
+    "sage2": {
+      "access": "closed",
+      "parameters_b": null,
+      "active_parameters_b": null,
+      "source": "https://openrouter.ai/levanto/sage2",
+      "provider": "Levanto",
+      "size_basis": "undisclosed",
+      "checked_at": "2026-12-29"
+    },
+    "jev-1.16": {
+      "access": "closed",
+      "parameters_b": null,
+      "active_parameters_b": null,
+      "source": "https://openrouter.ai/typesafe/jev-1.16",
+      "provider": "TypeSafe",
+      "size_basis": "undisclosed",
+      "checked_at": "2026-12-29"
+    },
+    "raven-1": {
+      "access": "closed",
+      "parameters_b": null,
+      "active_parameters_b": null,
+      "source": "https://openrouter.ai/langchain/raven-1",
+      "provider": "LangChain",
+      "size_basis": "undisclosed",
+      "checked_at": "2026-12-29"
+    },
+    "nemotron-3.5-decision-8b": {
+      "access": "open",
+      "parameters_b": 8,
+      "active_parameters_b": null,
+      "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "provider": "NVIDIA",
+      "size_basis": "reported model/backbone scale",
+      "checked_at": "2026-12-29"
+    },
+    "gemini-decision-2": {
+      "access": "closed",
+      "parameters_b": null,
+      "active_parameters_b": null,
+      "source": "https://openrouter.ai/google/gemini-decision-2",
+      "provider": "Google",
+      "size_basis": "undisclosed",
+      "checked_at": "2026-12-29"
     }
   },
-  "results_updated_at": "2026-12-09T14:12:55.678379+08:00",
+  "results_updated_at": "2026-12-29T17:12:14.135621+08:00",
   "inference_policy": {
     "id": "single-step-decision-v1",
     "criterion": "A native model call returns candidate probabilities directly in one decision step: direct scoring or a single decoding step, without generated reasoning, adaptive thinking, or generation of a textual probability vector.",
@@ -439,7 +493,13 @@
     "data/supplemental/d1.3-ultra.json",
     "data/supplemental/lingdt-decision-fast-1.0.json",
     "data/supplemental/groundhog-1.json",
-    "data/supplemental/bison-1.json"
+    "data/supplemental/bison-1.json",
+    "data/supplemental/subq-snap-1.3.json",
+    "data/supplemental/sage2.json",
+    "data/supplemental/jev-1.16.json",
+    "data/supplemental/raven-1.json",
+    "data/supplemental/nemotron-3.5-decision-8b.json",
+    "data/supplemental/gemini-decision-2.json"
   ],
   "model_colors": {
     "jev": "#8C729A",
@@ -453,7 +513,13 @@
     "d1.3-ultra": "#6D7448",
     "lingdt-decision-fast-1.0": "#9B647F",
     "groundhog-1": "#90704B",
-    "bison-1": "#4B7D7A"
+    "bison-1": "#4B7D7A",
+    "subq-snap-1.3": "#287E75",
+    "sage2": "#AF6453",
+    "jev-1.16": "#694783",
+    "raven-1": "#657083",
+    "nemotron-3.5-decision-8b": "#728744",
+    "gemini-decision-2": "#306DAD"
   },
   "display_names": {
     "wemm": "WeMM-JEV 27B Preview"
