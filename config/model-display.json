@@ -9,10 +9,10 @@
     "diffusion"
   ],
   "representative_models": [
-    "jev",
+    "jev-1.16",
     "pplx-decider-v1.3",
     "microsoft-decision-1.1",
-    "gemini-decision-1",
+    "gemini-decision-2",
     "lightdecision-1-27b",
     "wemm-release"
   ],

@@ -16,15 +16,15 @@
     "soft": "per-model native valid full-distribution Brier; no hard Brier or soft accuracy"
   },
   "representative_models": [
-    "jev",
+    "jev-1.16",
     "pplx-decider-v1.3",
     "microsoft-decision-1.1",
-    "gemini-decision-1",
+    "gemini-decision-2",
     "lightdecision-1-27b",
     "wemm-release"
   ],
   "model_metadata_checked_at": "2026-12-29",
-  "display_policy_sha256": "540bbaad398a002387fe895971e28201b5c82873942e716768a5c6856dd94bc9",
+  "display_policy_sha256": "85c2211dc9c911ac2f72e5631b34e65d28b7fe8a5130de264a7e38aa27f97529",
   "examples": "Three unmodified examples per category from the current 5,448-row release, with complementary sources, subcategories, and label types. No historical model response is attached.",
   "inference_policy": {
     "id": "single-step-decision-v1",
